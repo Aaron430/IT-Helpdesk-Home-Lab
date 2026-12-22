@@ -2,7 +2,7 @@
 Windows Server 2022, Active Directory, PowerShell, File Permissions, and IT Help Desk home lab
 Project 1: Active Directory Domain Administration & Help Desk Lab
 
-Environment: Windows Server 2022 (Desktop Experience) | Oracle VirtualBox | Domain: mydomain.com
+Environment: Windows Server 2022 (Desktop Experience) | Microsoft Azure | Domain: mydomain.com
 Skills Demonstrated: Active Directory (AD DS), Organizational Units (OUs), Role-Based Access Control (RBAC), PowerShell Automation, Group Policy (GPO), Account Lockout Recovery, Security Event Auditing
 
 Overview
